@@ -18,5 +18,5 @@ Yêu cầu: Python 3.10+. Chạy các lệnh sau để tạo môi trường ảo
 
 (Trên Windows PowerShell, thay dòng kích hoạt bằng: .venv\Scripts\Activate.ps1)
 
-## Chạy nhanh (Dùng khi bảo vệ)
+## Chạy nhanh 
 (Cập nhật lệnh chạy demo < 10 giây sau khi hoàn thiện src/)
