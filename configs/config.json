@@ -1,0 +1,16 @@
+{
+    "protocol": "csma_cd",
+    "N": 10,
+    "R": 10000000,
+    "L": 512,
+    "tau_max": 0.0000256,
+    "G": 0.5,
+    "seed": 1,
+    "sim_time": 0.1,
+    "kmax": 10,
+    "fixed_window": null,
+    "ifg_bits": 96,
+    "jam_bits": 32,
+    "slot_bits": 512,
+    "attempt_limit": 16
+}
